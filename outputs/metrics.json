@@ -1,0 +1,23 @@
+{
+  "test_loss": 0.3038799464702606,
+  "test_accuracy": 0.9028000235557556,
+  "image_size": 96,
+  "batch_size": 32,
+  "epochs_head": 8,
+  "epochs_finetune": 3,
+  "lr_head": 0.001,
+  "lr_finetune": 0.0001,
+  "fine_tune": true,
+  "class_names": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ]
+}

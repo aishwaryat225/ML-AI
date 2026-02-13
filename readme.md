@@ -7,4 +7,4 @@ Small practice project: classify clothing images from Fashion-MNIST into 10 cate
 conda create -n fashion-tf python=3.11 pip
 conda activate fashion-tf
 pip install --upgrade pip
-pip install tensorflow tensorflow-datasets matplotlib scikit-learn pillow
+pip install tensorflow tensorflow-datasets matplotlib scikit-learn pillow 
